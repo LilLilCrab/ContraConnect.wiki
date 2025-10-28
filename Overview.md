@@ -34,4 +34,3 @@ ContraConnect bridges the gap between skilled contractors seeking job opportunit
 
 * Storage: Firebase Cloud Storage
 
-## [Architecture]()
