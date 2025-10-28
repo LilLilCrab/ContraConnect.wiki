@@ -1,6 +1,6 @@
 # Welcome to the ContraConnect wiki!
 
-## Table of Contents: 
+### Table of Contents: 
 * [Overview]()
 
 * [Architecture](https://github.com/LilLilCrab/ContraConnect/wiki/Architecture)
