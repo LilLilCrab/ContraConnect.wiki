@@ -20,9 +20,12 @@ The frontend is built on Flutterflow a component-driven web application focused 
   - Dropdown Field: Contractors (user) are able to use a dropdown field to select the type of work for their business. 
 
 - **UI Design**: The visual design of the app initially brainstormed on **Figma**, ensuring a draft of the app's frontend and color pallet. After getting a draft done on Figma, later is implemented on **Flutterflow**, the backend connected to **Firebase**.
- 
+## Libraries and Tools
+- **Figma**: Used to design the UI before starting on Flutterflow
+- **Flutterflow**: Used to develop the frontend UI; building pages and widgets
 ## Interaction to the Backend
 The frontend communicates with the backend through Firebase. User data is collected in the application and stored in the Firestore database under the Users schema. For example when a user logs in, the frontend interacts with the backend **Firebase Authentication** verifies credentials and authenticates the user.
 
 ## Backend Architecture  
-The backend of the ContraConnect application is using **Firebase** for key functionalities such as user authentication, data storage and analytics. 
+The backend of the ContraConnect application is using **Firebase** for key functionalities such as user authentication, data storage and analytics. Firebase tools include Firestore (NoSQL database), Firebase Authrntication and Firebase Analytics.
+ 
