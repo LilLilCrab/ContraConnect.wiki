@@ -19,7 +19,7 @@ The frontend is built on Flutterflow a component-driven web application focused 
   - Textfield widgets: Users are able to input text that is saved in the backend in user collections, such as login authentication, business names or any other data entry forms.
   - Dropdown Field: Contractors (user) are able to use a dropdown field to select the type of work for their business. 
 
-- **UI Design**: The visual design of the app initially brainstormed on **Figma**, ensuring a draft of the app's frontend and color pallet. After getting a draft done on Figma, later is implemented on **Flutterflow**, the backend connected to **Firebase**.
+- **UI Design**: The visual design of the app initially worked on **Figma**, ensuring a frontend UI and a color pallet. After getting a draft done on Figma,later is implemented on **Flutterflow**, the backend connected to **Firebase**.
 ## Libraries and Tools
 - **Figma**: Used to design the UI before starting on Flutterflow
 - **Flutterflow**: Used to develop the frontend UI; building pages and widgets
