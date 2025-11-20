@@ -9,6 +9,8 @@ The following diagram shows the architecture of the ContraConnect application, s
 
 <img width="324" height="487" alt="Screenshot 2025-11-13 102252" src="https://github.com/user-attachments/assets/a346b09a-683e-4de6-9f86-22e1df50a1de" />
 
+<img width="376" height="346" alt="image" src="https://github.com/user-attachments/assets/2d1f4167-216e-448e-b2e2-39014c1acfad" />
+
 
 ## Frontend Architecture
 The frontend is built on Flutterflow a component-driven web application focused on clarity, scalability, and ease of development. It follows a predictable, layered structure that separates UI, state management, API communication, and utilities. This keeps the codebase easy to navigate and reduces friction when adding features like messaging, contractor profiles, bookings, or dashboards.
@@ -21,11 +23,27 @@ The frontend is built on Flutterflow a component-driven web application focused 
 
 - **UI Design**: The visual design of the app initially worked on **Figma**, ensuring a frontend UI and a color pallet. After getting a draft done on Figma,later is implemented on **Flutterflow**, the backend connected to **Firebase**.
 ## Libraries and Tools
-- **Figma**: Used to design the UI before starting on Flutterflow
-- **Flutterflow**: Used to develop the frontend UI; building pages and widgets
+- **Figma**: Used to design the UI before starting on Flutterflow.
+- **Flutterflow**: Used to develop the frontend UI; building pages and widgets.
 ## Interaction to the Backend
 The frontend communicates with the backend through Firebase. User data is collected in the application and stored in the Firestore database under the Users schema. For example when a user logs in, the frontend interacts with the backend **Firebase Authentication** verifies credentials and authenticates the user.
 
 ## Backend Architecture  
-The backend of the ContraConnect application is using **Firebase** for key functionalities such as user authentication, data storage and analytics. Firebase tools include Firestore (NoSQL database), Firebase Authrntication and Firebase Analytics.
- 
+The backend of the ContraConnect application is using **Firebase** for key functionalities such as user authentication, data storage and analytics. Firebase tools include Firestore (NoSQL database), Firebase Authentication and Firebase Analytics.
+
+## Key Components
+- Firebase: The core platform created by Google to that provides backend services, such as: manage user authentication, data storage and app analytics.
+- Firestore: The NoSQL database that stores the users data, app related information and other contents of the app that needs to be stored.
+- Firebase Authentication: Handles users sign-in, account creation and identity verification.
+- Firebase Analytics: Provides insights into app usage and user behavior, helping to track metrics and improve user experience.
+
+## User Authentication And Account Creation
+- Purpose: To enable users sign-in and account creation.
+- Tools: Firebase Authentication and Firestore.
+
+ **Firebase Authentication**
+  - Verifies the user's identity and redirects them to the app's main page.
+  - Method Support: **Email** and **Password**.
+
+
+
