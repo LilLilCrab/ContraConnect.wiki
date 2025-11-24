@@ -3,7 +3,7 @@
 ### Table of Contents: 
 * [Overview](https://github.com/LilLilCrab/ContraConnect/wiki/Overview)
 * [Architecture](https://github.com/LilLilCrab/ContraConnect/wiki/Architecture)
-* [UX Flow]()
+* [UX Flow](https://github.com/LilLilCrab/ContraConnect/wiki/UX-Flow)
 * [Database Schema]()
 * [Metrics]()
 * [API Documentation]()
