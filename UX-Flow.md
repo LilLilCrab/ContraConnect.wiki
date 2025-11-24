@@ -6,4 +6,9 @@ The UX Flow section outlines how users move through the application, giving deve
 
 Displaying the layout of the different app screens within ContraConnect.
 
+<img width="411" height="518" alt="image" src="https://github.com/user-attachments/assets/da6992f0-9216-4fd3-b18b-6e96ebbfca1d" />
+
+
 ## App screen flow:
+Sign-up Screen
+
