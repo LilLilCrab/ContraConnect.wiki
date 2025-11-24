@@ -45,5 +45,34 @@ The backend of the ContraConnect application is using **Firebase** for key funct
   - Verifies the user's identity and redirects them to the app's main page.
   - Method Support: **Email** and **Password**.
 
+ **Firestore**
+   - Stores key user information such as: 
+     - Email 
+     - Password
+     - Profile Photo URL
+
+     **Other information included by Firestore:**
+     - User Activities ( button presses & page views)
+     - Active User 
+     - User retention rate
+     - Completion rates (user profile creation)
+     - Insights into the performance of specific buttons or features
+
+**Firebase Analytics**
+Firebase Analytics collects data on the app usage, user interaction and performance including:
+
+- User activities (button presses & page views)
+- Active users & retention rates
+- Completion rate for important user flows (e.g., onboarding, registration)
+- Insights into specific button or feature performance
+
+**Interaction with Frontend**
+
+The backend supplies essential data and authentication services to the frontend. For example, when a user creates an account, the frontend sends their information to Firestore, where their credentials and profile details are stored. Firebase Analytics also monitors user behavior and interactions, offering insights that help improve the app’s functionality and overall user experience.
+
+**Summary**
+
+ContraConnect’s architecture is designed for scalability, maintainability, and smooth development. The frontend, built with FlutterFlow, delivers a modular and consistent user interface, while the Firebase backend manages user authentication, data storage, and real-time updates. Together, these components provide a seamless experience for users and offer meaningful insights into how the platform is performing and evolving.
+
 
 
