@@ -6,28 +6,28 @@ The UX Flow section outlines how users move through the application, giving deve
 
 Displaying the layout of the different app screens within ContraConnect.
 
-<img width="411" height="518" alt="image" src="https://github.com/user-attachments/assets/da6992f0-9216-4fd3-b18b-6e96ebbfca1d" />
-
 <img width="826" height="364" alt="image" src="https://github.com/user-attachments/assets/be398ed7-4c65-4c9e-9f74-74bec1f8fa07" />
+
+<img width="411" height="518" alt="image" src="https://github.com/user-attachments/assets/da6992f0-9216-4fd3-b18b-6e96ebbfca1d" />
 
 
 
 # App screen flow:
 ## **Sign-up Screen**
+<img width="207" height="453" alt="image" src="https://github.com/user-attachments/assets/e0ee1cd5-340d-4f19-bf77-2079a5b1badf" />
 
-<img width="352" height="526" alt="image" src="https://github.com/user-attachments/assets/fce853d7-b809-424d-9c54-2901c1d14e3c" />
 
 ## **Login Screen**
+<img width="208" height="453" alt="image" src="https://github.com/user-attachments/assets/4c30ad32-a45b-4f88-9cae-1143df573de3" />
 
-<img width="352" height="516" alt="image" src="https://github.com/user-attachments/assets/5378d6f8-f349-4d14-8bee-7b02b86ad440" />
 
 ## **Onboarding Homeowner**
+<img width="205" height="452" alt="image" src="https://github.com/user-attachments/assets/69e5aa04-213c-4c36-b2d5-8fd098740e74" />
 
-<img width="310" height="533" alt="image" src="https://github.com/user-attachments/assets/2e90abe9-7470-4e38-9601-7cffe3329d75" />
 
 ## **Onboarding Contractor**
+<img width="207" height="450" alt="image" src="https://github.com/user-attachments/assets/d5d67766-87ed-4dfa-bb7c-4624df950353" />
 
-<img width="194" height="413" alt="image" src="https://github.com/user-attachments/assets/ef6a2b33-05d2-46ca-b2d3-2a7a64ce85d7" />
 
 ## **Homeowner Job Request**
 
@@ -35,7 +35,9 @@ Displaying the layout of the different app screens within ContraConnect.
 
 
 ## **Homeowner Jobs list Screen**
-<img width="261" height="549" alt="image" src="https://github.com/user-attachments/assets/66985e80-1093-43a8-b9fc-58b80f273f6f" />
+<img width="204" height="455" alt="image" src="https://github.com/user-attachments/assets/f2ecdb1e-d3f8-4229-82e0-973bf06ed02a" />
 
+## **Contractor Requests Screen Homeowner By Homeowner**
+<img width="203" height="453" alt="image" src="https://github.com/user-attachments/assets/7413898b-5b06-4c8e-8024-5b0b1e796447" />
 
 
