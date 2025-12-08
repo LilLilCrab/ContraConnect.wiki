@@ -4,7 +4,7 @@
 * [Overview](https://github.com/LilLilCrab/ContraConnect/wiki/Overview)
 * [Architecture](https://github.com/LilLilCrab/ContraConnect/wiki/Architecture)
 * [UX Flow](https://github.com/LilLilCrab/ContraConnect/wiki/UX-Flow)
-* [Database Schema]()
+* [Database Schema](https://github.com/LilLilCrab/ContraConnect/wiki/Database-Schema)
 * [Metrics](https://github.com/LilLilCrab/ContraConnect/wiki/Metrics)
 * [API Documentation]()
 * [Backend Services]()
