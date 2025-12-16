@@ -1,4 +1,4 @@
-# B. Architecture
+# Architecture
 
 ## Purpose:
 ContraConnect follows a client-server architecture built on Firebase for scalability, security, and real-time data synchronization.
