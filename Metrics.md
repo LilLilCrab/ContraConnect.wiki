@@ -8,7 +8,7 @@ Measures user satisfaction, attitudes, and perceived value of the product.
 - **Net Promoter Score (NPS)**: How likely will the user recommend the app to others.
 - **Customer Satisfaction (CSAT)**: How satisfied are the users with their overall experience.
 ### Metrics Collection:
-- **NPS**: Collected through the survey //////////////////////////////////////////////////////////
+- **NPS**: : Collected through the survey, we received an NPS score of 6/10, indicating moderate satisfaction. Feedback suggests users appreciate the core functionality but expect improvements in usability and feature completeness. These insights will guide future iterations.
 - **CSAT**: Collected through the survey where the user rates their experience on a scale from 1 to 5. The score is calculated by dividing the number of satisfied users by the total responses and multiply by 100.
 
 ## Engagement 
@@ -33,6 +33,18 @@ Measures how well the product keeps the users engaged overtime.
 - **Retention Rate (e.g., Day 1, Day 7, and Day 30)**: The percentage of users who continued to use the app over a specific amount of time. 
 - **Last Logged In**: The time elapsed since the user last logged in to the app, helps track user engagement frequency. 
 ### Metrics Collection:
+- **Retention Rate**: Collected via Firebase Analytics.
+- **Time from Last Login**: Measured through Firebase.
+
+## Task Success
+
+Measures how well users are able to complete tasks and achieve their goals.
+
+## Key Metrics:
+- **Goal Completion Rate**: The percentage of users who successfully complete their goals within the app.
+## Metrics Collection:
+- **Goal Completion Rate**: Collected via custom events set up in Firebase Analytics.
+
 
 
 
