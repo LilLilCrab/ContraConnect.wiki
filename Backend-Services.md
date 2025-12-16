@@ -24,11 +24,51 @@ ContraConnect uses email and password authentication provided by Firebase. This 
 
 There are no custom authentication providers or rules beyond standard Firebase Authentication. User roles and permissions are enforced at the database security level.
 
-## Cloud Functions
+## Custom Functions
 
-## Purpose: Overview of cloud functions used in ContraConnect, including their triggers, code and deployment process.
+## Purpose:
+Overview of custom functions used in ContraConnect, including the code and deployment process.
 
-/////////////////
+## Custom Function: verifyUser
+
+## What is the Function doing:
+- Imports FlutterFlow and Firebase dependencies required for a custom action.
+- Defines a custom action verifyUser that:
+  - Accepts a DocumentReference (userRef) pointing to a Firestore user document.
+  - Updates the document by setting isVerified to true.
+  - Returns a String indicating either "Success" or an error message.
+- Functionally, this is a valid and minimal Firestore update operation and will work as intended if:
+  - userRef points to an existing document.
+  - Firestore security rules allow the update.
+  - The calling context awaits the result.
+
+```
+// Automatic FlutterFlow imports
+import '/backend/backend.dart';
+import '/flutter_flow/flutter_flow_theme.dart';
+import '/flutter_flow/flutter_flow_util.dart';
+import '/custom_code/actions/index.dart'; // Imports other custom actions
+import '/flutter_flow/custom_functions.dart'; // Imports custom functions
+import 'package:flutter/material.dart';
+// Begin custom action code
+// DO NOT REMOVE OR MODIFY THE CODE ABOVE!
+
+import 'package:cloud_firestore/cloud_firestore.dart';
+
+Future<String> verifyUser(DocumentReference userRef) async {
+  try {
+    await userRef.update({'isVerified': true});
+    return 'Success';
+  } catch (e) {
+    return 'Error: ${e.toString()}';
+  }
+}
+```
+## Summary
+- The action is valid and correctly structured for FlutterFlow.
+- It updates a user document’s verification state in Firestore.
+- Improving error handling, return types, and audit fields will make it more robust and production-ready.
+
 
 ## Database Security
 ## Configuration:
