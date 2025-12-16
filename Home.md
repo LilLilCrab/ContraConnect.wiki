@@ -6,7 +6,6 @@
 * [UX Flow](https://github.com/LilLilCrab/ContraConnect/wiki/UX-Flow)
 * [Database Schema](https://github.com/LilLilCrab/ContraConnect/wiki/Database-Schema)
 * [Metrics](https://github.com/LilLilCrab/ContraConnect/wiki/Metrics)
-* [API Documentation]()
 * [Backend Services](https://github.com/LilLilCrab/ContraConnect/wiki/Backend-Services)
 
 ## What is ContraConnect?
